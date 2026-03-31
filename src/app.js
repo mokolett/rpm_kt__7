@@ -1,5 +1,3 @@
-// src/app.js
-
 function initApp() {
   const searchFormContainer = document.querySelector('.search-form-container');
   const travelsContainer = document.querySelector('.travels');
